@@ -36,7 +36,12 @@
 				$body.removeClass('is-preload');
 			}, 100);
 		});
-
+		// correo
+		$window.onbeforeunload = () => {
+  for(const form of document.getElementsByTagName('form')) {
+		    form.reset();
+  }
+		}
 	// Touch?
 		if (browser.mobile) {
 
